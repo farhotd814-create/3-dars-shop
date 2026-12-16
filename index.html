@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Shelf - Online Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+
+  <!-- Yuqori aksiya paneli (Top Bar) -->
+  <div class="top-bar">
+    <p>LIMITED OFFER: 30% OFF. Use RABBIT30 at Checkout. <span class="timer">23 : 15 : 00</span></p>
+  </div>
+
+  <!-- Asosiy Header -->
+  <header class="header">
+    <div class="container header-main">
+      <!-- Logo -->
+      <a href="#" class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#17AF26">
+          <path d="M12 2C12 2 9.5 7 9.5 10.5C9.5 11.5 10 12.2 10 12.2C10 12.2 6.5 9.5 4 10.5C6.5 12.5 8.5 14 8.5 14C8.5 14 4 14.5 2.5 16.5C5.5 17 8.5 16.5 8.5 16.5C8.5 16.5 6.5 19 6.5 21C9 19.5 11 17.5 11 17.5V22H13V17.5C13 17.5 15 19.5 17.5 21C17.5 19 15.5 16.5 15.5 16.5C15.5 16.5 18.5 17 21.5 16.5C20 14.5 15.5 14 15.5 14C15.5 14 17.5 12.5 20 10.5C17.5 9.5 14 12.2 14 12.2C14 12.2 14.5 11.5 14.5 10.5C14.5 7 12 2 12 2Z"/>
+        </svg>
+        <div class="logo-text">
+          <span class="brand-name">TOP SHELF</span>
+          <span class="brand-sub">BRITISH COLUMBIA</span>
+        </div>
+      </a>
+
+      <!-- Qidiruv maydoni -->
+      <div class="search-box">
+        <input type="text" placeholder="Search" />
+        <button type="button" class="search-btn" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Hisob va Savatcha -->
+      <div class="header-actions">
+        <a href="#" class="account-link">Your Account</a>
+        <span class="divider"></span>
+        <a href="#" class="cart-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigatsiya menyusi -->
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li><a href="#">Shop All</a></li>
+        <li><a href="#">Flower <span class="arrow">⌄</span></a></li>
+        <li><a href="#">Edibles</a></li>
+        <li><a href="#">Concentrates <span class="arrow">⌄</span></a></li>
+        <li><a href="#">Mushrooms</a></li>
+        <li><a href="#">Promotions/Bundles <span class="arrow">⌄</span></a></li>
+        <li><a href="#">Support <span class="arrow">⌄</span></a></li>
+        <li><a href="#">Rewards</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Asosiy Hero qismi -->
+  <section class="hero">
+    <div class="container hero-container">
+      <!-- Chap tomondagi matnlar -->
+      <div class="hero-content">
+        <span class="hero-tag">BEST SELLER</span>
+        <h1 class="hero-title">BEST DISPENSARY TO BUY WEED ONLINE</h1>
+        <p class="hero-subtitle">Vitamins & Supplements</p>
+
+        <div class="hero-offers">
+          <span>Get 25% off</span>
+          <span class="offer-divider"></span>
+          <span>Free Shipping</span>
+        </div>
+
+        <a href="#" class="btn-primary">Shop All</a>
+      </div>
+
+      <!-- O'ng tomondagi 3D izometrik kublar va mahsulot rasmlari -->
+      <div class="hero-visual">
+        <!-- 1-kub (Chap kichik) -->
+        <div class="cube-wrapper cube-1">
+          <img src="./1 picture.png" alt="Product 1" class="product-img" />
+          <div class="iso-cube">
+            <div class="face top"></div>
+            <div class="face left"></div>
+            <div class="face right"></div>
+          </div>
+        </div>
+
+        <!-- 2-kub (O'rta baland) -->
+        <div class="cube-wrapper cube-2">
+          <img src="./2 picture.png" alt="Product 2" class="product-img" />
+          <div class="iso-cube">
+            <div class="face top"></div>
+            <div class="face left"></div>
+            <div class="face right"></div>
+          </div>
+        </div>
+
+        <!-- 3-kub (O'ng o'rtacha) -->
+        <div class="cube-wrapper cube-3">
+          <img src="./3 picture.png" alt="Product 3" class="product-img" />
+          <div class="iso-cube">
+            <div class="face top"></div>
+            <div class="face left"></div>
+            <div class="face right"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
